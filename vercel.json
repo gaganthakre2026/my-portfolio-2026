@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "online-portfolio.html", "use": "@vercel/static" },
+    { "src": "assets/**/*", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/online-portfolio", "dest": "/online-portfolio.html" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}

@@ -4,6 +4,7 @@
   "description": "AI & ML Specialist Portfolio - Gagan Thakre",
   "main": "index.html",
   "scripts": {
+    "build": "echo \"No build required\"",
     "start": "http-server -p 8000 -c-1",
     "dev": "http-server -p 8000 -c-1 --cors",
     "serve": "python -m http.server 8000"
