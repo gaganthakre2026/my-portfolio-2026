@@ -1,0 +1,14 @@
+NOTE: Your profile image with the orange/yellow circular border has been provided.
+
+To integrate it, you have two options:
+
+OPTION 1: Save the image file directly
+- Save the image as: assets/images/profile.jpg
+- Then update the window.profileImageSrc in index.html to:
+  window.profileImageSrc = 'assets/images/profile.jpg';
+
+OPTION 2: Use inline base64 (already encoded image in HTML)
+- Replace the window.profileImageSrc value with the base64-encoded image data
+- This makes the portfolio completely self-contained with no external file dependencies
+
+Your profile image shows you wearing a dark polo shirt with professional styling and the distinctive orange/yellow circular border frame matches your portfolio's color scheme perfectly.

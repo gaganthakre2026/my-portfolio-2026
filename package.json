@@ -1,0 +1,29 @@
+{
+  "name": "gagan-thakre-portfolio",
+  "version": "1.0.0",
+  "description": "AI & ML Specialist Portfolio - Gagan Thakre",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -c-1",
+    "dev": "http-server -p 8000 -c-1 --cors",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "ai",
+    "machine-learning",
+    "web-development",
+    "fullstack"
+  ],
+  "author": "Gagan Thakre",
+  "email": "gaganthakre67@gmail.com",
+  "phone": "+91 9422998756",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio.git"
+  }
+}
